@@ -1,5 +1,7 @@
 - solved by @Yanamachi
 
+![images](../../images/JohnCena-1.jpg)
+
 주어진 파일의 원본 이미지와 사본 이미지의 다른 부분을 확인하는 하단의 solve.py를 통해 플래그를 획득할 수 있다. 
 ```
 import io
@@ -62,5 +64,6 @@ if not match:
 
 print(match.group().decode("ascii"))
 ```
+![images](../../images/JohnCena-2.jpg)
 
-- Flag: scriptCTF{y0u_c4nt_s33_m3_unl355_y0u_s33_m3???}
+- Flag: `scriptCTF{y0u_c4nt_s33_m3_unl355_y0u_s33_m3???}`
