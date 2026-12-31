@@ -41,5 +41,7 @@ for utc_offset in range(-12, 15):
         except ValueError:
             pass
 ```
+![images](../../images/Oops-1.jpg)
 
+![images](../../images/Oops-2.jpg)
 - Flag: scriptCTF{mY_buck37_ls_l34klng!}
